@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "90683d843a717c56",
+    "type": "split",
+    "children": [
+      {
+        "id": "36e6a75d4d061570",
+        "type": "tabs",
+        "dimension": 51.6,
+        "children": [
+          {
+            "id": "817b7994acf1d402",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "text/c语言基本语法.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "c语言基本语法"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7b25ea1386058269",
+        "type": "tabs",
+        "dimension": 48.4,
+        "children": [
+          {
+            "id": "8fd5e5be4ecefaef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "text/c语言基本语法.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "c语言基本语法"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d9e1d1a307fb8c25",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ec8f7c272897c24",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0addbf63239c748",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "6cc37b47136d4865",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "bff20b75a451bf16",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0c11774b6f420104",
+    "type": "split",
+    "children": [
+      {
+        "id": "61c82b4c5cfaba7f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3a44eca284b5a8c0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "c语言基础语法.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "c语言基础语法 的反向链接列表"
+            }
+          },
+          {
+            "id": "220802cad9b32eb6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "c语言基础语法.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "c语言基础语法 的出链列表"
+            }
+          },
+          {
+            "id": "eb7244b679bbca8d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "133f23e71f4194fe",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "59ab6aeaf0e292c3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "c语言基础语法.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "c语言基础语法 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "817b7994acf1d402",
+  "lastOpenFiles": [
+    "text/c语言基础语法.md",
+    "text/c语言基本语法.md",
+    "image/fe996391678ef30e0146b24053a008a1.png",
+    "image/f442811ace363eca5099201b4c7ba53d.png",
+    "image/7f0d702c3ed123728fd7053ad0e41048.png",
+    "image/5ff6222741626934252806dba3390629.png",
+    "text",
+    "image",
+    "欢迎.md"
+  ]
+}

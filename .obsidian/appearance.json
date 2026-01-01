@@ -1,0 +1,10 @@
+{
+  "cssTheme": "Cupertino",
+  "interfaceFontFamily": "霞鹜文楷",
+  "textFontFamily": "霞鹜文楷",
+  "monospaceFontFamily": "霞鹜文楷",
+  "baseFontSize": 23,
+  "enabledCssSnippets": [
+    "line-space"
+  ]
+}
